@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+section{
+    width: 100%;
+    min-height: 100vh;
+}
+
+h2{
+    background-color: #ffffff;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.home{
+    background-color:aqua;
+}
+
+.about{
+    background-color:burlywood;
+}
+
+.products{
+    background-color: purple;
+}
+
+.services{
+    background-color: palevioletred;
+}
+
+.contact{
+    background-color: lightcoral;
+}
+
+.home h2{
+    background-color: #ffffff;
+}
+
+.about h2{
+    background-color: #ffffff;
+}
+
+.products h2{
+    background-color: #ffffff;
+}
+
+.services h2{
+    background-color: #ffffff;
+}
+
+.contact h2{
+    background-color: #ffffff;
+}
+
+.content{
+    width: min(92%, 380px);
+    margin: 14px auto 0;
+    background: #ffffff;
+    max-height: 520px;
+    overflow-y: auto;
+}
+
+.content-block{
+    border-bottom: 2px solid rgba(0, 0, 0, 0.25);
+}
+
+.content-block:last-child{
+    border-bottom: none;
+}
+
+.block-title{
+    height: 80px;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    background: #f4f4f4;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+.block-body{
+    height: 240px;
+}
+
+.block-1{
+    background: #ff00a8;
+}
+
+.block-2{
+    background: #d6b382;
+}
+
+.block-3{
+    background: #7000ff;
+}
+
+.block-4{
+    background: #23f14c;
+}
