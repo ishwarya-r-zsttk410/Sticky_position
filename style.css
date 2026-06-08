@@ -75,7 +75,7 @@ h2{
 }
 
 .content{
-    width: min(92%, 380px);
+    width: 380px;
     margin: 14px auto 0;
     background: #ffffff;
     max-height: 520px;
